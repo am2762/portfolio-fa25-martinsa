@@ -21,7 +21,7 @@ We mounted the printed rotor in the Big Blue wind tunnel and measured torque, ro
 
 ## My Contribution
 
-[PLACEHOLDER: describe what you worked on]
+I contributed to three parts of the project: the CAD, the testing, and the data analysis. On the CAD side, I helped turn our chord and twist calculations into the printable blade geometry and check it against the length, axial extent, and attachment constraints. During testing, I helped run the wind tunnel brake sweeps at each wind speed. In the data analysis, I helped process the measurements into shaft power and torque curves, fit the power coefficient against tip-speed ratio, and weight the results by the Weibull distribution to find the best fixed operating speed.
 
 ## Figures
 
